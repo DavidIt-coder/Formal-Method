@@ -10,6 +10,7 @@
 | Lab 2 | 命题逻辑与 SAT 求解 | [lab2/report.md](lab2/report.md) | [labReview/review2.md](labReview/review2.md) |
 | Lab 3 | 谓词逻辑与 SMT 求解 | [lab3/report.md](lab3/report.md) | [labReview/lab3_review.md](labReview/lab3_review.md) |
 | Lab 4 | 程序规约与定理证明 | [lab4/report.md](lab4/report.md) | [labReview/lab4_review.md](labReview/lab4_review.md) |
+| Lab 5 | 线性时态逻辑与 Büchi 自动机 | [lab5/report.md](lab5/report.md) | [labReview/lab5_review.md](labReview/lab5_review.md) |
 
 ## 项目结构
 
@@ -74,15 +75,23 @@ Formal-Method/
 │   ├── mission6/                   # Rocq 列表归纳证明
 │   ├── mission7/                   # 验证 LLM 生成的 C 程序
 │   └── images/                     # 按任务分类的报告截图
+├── lab5/                           # 实验 5：线性时态逻辑与 Büchi 自动机
+│   ├── report.md                   # 实验报告与验证结果
+│   ├── mission0/…mission6/、mission8/  # 按任务保存的截图
+│   └── mission7/                   # lasso 轨迹的请求—响应检查及截图
+│       ├── lab5_solution.cpp       # holdsResponse 实现
+│       └── test.cpp                # 五条固定轨迹的测试
 ├── labManual/                      # 实验任务书
 │   ├── 实验1_从软件测试到形式化验证_实验任务.pdf
 │   ├── 实验2_命题逻辑与SAT求解_实验任务.pdf
 │   ├── 实验3_谓词逻辑与SMT求解_实验任务.pdf
-│   └── 实验4_程序规约与定理证明_实验任务.pdf
+│   ├── 实验4_程序规约与定理证明_实验任务.pdf
+│   └── 实验5_线性时态逻辑与Büchi自动机_实验任务.pdf
 ├── labReview/                      # 实验过程回顾与知识总结
 │   ├── review2.md
 │   ├── lab3_review.md              # 实验 3 的运行方法、操作过程和建模思路
-│   └── lab4_review.md              # 实验 4 的规约、证明与分析回顾
+│   ├── lab4_review.md              # 实验 4 的规约、证明与分析回顾
+│   └── lab5_review.md              # 实验 5 的 LTL、lasso 轨迹与自动机回顾
 ├── .gitignore
 └── README.md
 ```
@@ -92,9 +101,10 @@ Formal-Method/
 
 - Windows、PowerShell、Visual Studio Code。
 - WSL / Ubuntu：运行 MiniSAT 和 Linux 下的编译测试。
-- GCC / G++，实验 2、3 的 C++ 程序采用 C++17。
+- GCC / G++，实验 2、3、5 的 C++ 程序采用 C++17。
 - CBMC 6.11：实验 1 的有界模型检查。
 - MiniSAT：实验 2 的 SAT 求解。
 - Python、Z3Py（`z3-solver`）：实验 3 的 SMT 建模、性质验证、不可满足核分析和优化求解。
 - Frama-C（WP、Eva）、Alt-Ergo：实验 4 的 ACSL 契约、运行时安全证明和值分析。
 - Rocq 9.1、VsRocq：实验 4 的交互式定理证明与脚本检查。
+- Spot（在线应用、WSL 命令行）与 Aalta：实验 5 的 LTL 公式检查、Büchi 自动机生成和可满足性分析。
